@@ -14,6 +14,16 @@ curl -sSLO --fail https://raw.githubusercontent.com/framps/raspiBackup/master/pu
 ```
 and use the installer menus to install *raspiBackup* and to configure the most important options.
 
+### Special installer option to define and use a download- and update location other than github
+
+Use option -d in the installer to define another location either when installing *raspiBackup* initially or later on with another *raspiBackupInstallUI* call (See below)
+
+Example:
+
+```
+curl -sSLO --fail https://<downloadLocation>/framps/raspiBackup@master/published/raspiBackupInstallUI.sh && sudo bash ./raspiBackupInstallUI.sh -i -d https://<downloadLocation>/framps/raspiBackup@master/published
+```
+
 ## Invocation if the installer was already installed
 
 ```
@@ -141,6 +151,7 @@ The following options allow the installer to perform certain functions directly 
 
 * -i: Re/Installation of *raspiBackup*
 * -e: Re/Installation of the *raspiBackup* sample extensions
+* -d: Alternate download and update location
 * -h: Display a help text
 * -U: Update of the installer `raspiBackupInstallUI`
 * -u: Uninstall *raspiBackup* including installer
