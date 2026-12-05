@@ -14,6 +14,7 @@ curl -sSLO --fail https://raw.githubusercontent.com/framps/raspiBackup/master/pu
 ```
 and use the installer menus to install *raspiBackup* and to configure the most important options.
 
+<a name="customdownload"></a>
 ### Special installer option to define and use a download- and update location other than github
 
 Use option -d in the installer to define another location either when installing *raspiBackup* initially or later on with another *raspiBackupInstallUI* call (See below)
